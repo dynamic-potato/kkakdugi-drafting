@@ -33,6 +33,28 @@
 `fonts/ttf/` 내 TTF 4개를 설치하면 됩니다.
 
 
+## CAD에서 사용하기
+※ 세필 느낌을 원하시면 ExtraLight, 기존 CAD 서체와 비슷한 느낌을 원하시면 Light를 추천드립니다.
+
+### 설치
+- Windows : TTF 4개 선택 → 마우스 오른쪽 → 모든 사용자용으로 설치
+- macOS : TTF 더블 클릭 → 서체 관리자에서 설치
+- 설치 후 CAD 프로그램을 다시 실행하면 글꼴 목록에 [깍두기 도면체, 깍두기 도면체 Light, 깍두기 도면체 ExtraLight]로 나타납니다.
+
+### FreeCAD (TechDraw)
+- 환경 설정 > TechDraw > 일반 > 라벨 글꼴 → "깍두기 도면체 Light 또는 ExtraLight"<br>
+  ※ 라벨과 새로 만드는 치수에 적용됩니다. 이미 만든 치수에는 적용되지 않습니다.
+
+### KiCad (PCB 실크)
+- 텍스트 속성의 Font 목록 → "깍두기 도면체"
+- 다른 PC에서 프로젝트를 열 때도 같은 글꼴로 보이게 하려면 Board Setup에서 Embed fonts를 켭니다.
+
+※ PCB 실크 스크린의 경우 Light, ExtraLight로 하면 획이 얇아서 인쇄가 안될 가능성이 있습니다.
+
+### 자간
+- 깍두기 도면체는 글자 폭 안에 자체 간격이 들어 있어 자간과 폭 비율을 기본 값으로 두셔야 전각/반각 정렬됩니다.
+
+
 ## 깍두기 도면체의 특징
 
 - 구분성 : [1, I, i, |], [0, O, o, ㅇ] 등 비슷한 글자들로 인해 **혼동되지 않도록 글자를 설계**하여 확실한 구분감을 제공합니다.
@@ -45,6 +67,8 @@
 - SIL Open Font License 1.1 : `OFL.txt`
 - 개인/상업 용도 모두 무료 및 수정/재배포 자유
 - 글꼴 단독 판매 금지
+- 예약 글꼴 이름(RFN) : 「Kkakdugi Drafting」, 「깍두기 도면체」 (1.002부터)
+- 추가 허락 : 웹페이지/앱/게임 안에 넣어 쓰려고 필요한 글자만 남기거나(서브셋) 웹폰트 형식으로 바꾼 경우, 글자 모양을 고치지 않았다면 위 이름을 그대로 써도 됩니다. 단, 이렇게 만든 파일을 설치용 글꼴 파일로 따로 배포할 때는 이름을 바꿔야 합니다.
 
 
 ## 만든 사람
@@ -88,6 +112,28 @@ Kkakdugi Drafting is a typeface drawn one stroke at a time to bring the beauty o
 Install the four TTF files in `fonts/ttf/`.
 
 
+## Using it in CAD
+※ For a fine-pen look we recommend ExtraLight; for a look closer to existing CAD fonts, Light.
+
+### Installation
+- Windows : select the 4 TTF files → right-click → Install for all users
+- macOS : double-click the TTF → install in Font Book
+- After installing, restart your CAD program. The font appears in the font list as [Kkakdugi Drafting, Kkakdugi Drafting Light, Kkakdugi Drafting ExtraLight].
+
+### FreeCAD (TechDraw)
+- Preferences > TechDraw > General > Label Font → "Kkakdugi Drafting Light or ExtraLight"<br>
+  ※ Applies to labels and newly created dimensions. Existing dimensions are not changed.
+
+### KiCad (PCB silkscreen)
+- Text properties → Font list → "Kkakdugi Drafting"
+- To show the same font when the project is opened on another PC, turn on Embed fonts in Board Setup.
+
+※ For PCB silkscreen, Light and ExtraLight strokes may be too thin to print.
+
+### Letter spacing
+- Kkakdugi Drafting has its own spacing built into each character width. Keep tracking and width factor at their defaults to stay aligned on the half-width/full-width grid.
+
+
 ## Features
 
 - Distinction : Glyphs are **designed so that look-alike characters** such as [1, I, i, |] and [0, O, o, ㅇ] **are not confused**, so each one stays clearly distinct.
@@ -100,6 +146,8 @@ Install the four TTF files in `fonts/ttf/`.
 - SIL Open Font License 1.1 : `OFL.txt`
 - Free for personal and commercial use; free to modify and redistribute
 - The font files may not be sold by themselves
+- Reserved Font Names: "Kkakdugi Drafting", "깍두기 도면체" (from 1.002)
+- Additional permission: If you subset the font or convert it to a webfont format to use it inside a web page, app or game, you may keep these names as long as the glyph shapes are unchanged. If you distribute such a file separately as an installable font, you must rename it.
 
 
 ## Author
