@@ -17,7 +17,9 @@
 | 도면/공학 기호 (Ø ± ° ℃ ⌀ ∠ ⊥ ∥ ▽ ◇ 원문자 ①~⑳, 물결표 등) | 약 300 |
 | 수학 기호 (연산/관계/적분/화살표/괄호 등 공학 수학 범위) + 수식 조판(OpenType MATH) | 약 220 |
 | 수학 이탤릭/굵은 문자 (수식 편집기가 변수/벡터에 자동으로 사용) | 230 |
-| 전기 기호 (⏚ ⎓ ∿ ⏻ ⚠ 등) | 25 |
+| 전기 기호 (⏚ ⎓ ∿ ⏻ ⚠ 등) + 회로 기호 (저항, 커패시터, 다이오드, 트랜지스터, 논리 게이트 등) | 44 |
+| 괘선 (─ ━ │ ┃ ┌ ┏ ╔ ═ ╭ ╱ 등) | 134 |
+| 블록 요소 (▀ ▄ █ ▌ ▐ ░ ▒ ▓ 등) | 32 |
 
 
 ## 굵기
@@ -96,7 +98,9 @@ Kkakdugi Drafting is a typeface drawn one stroke at a time to bring the beauty o
 | Drawing/engineering symbols (Ø ± ° ℃ ⌀ ∠ ⊥ ∥ ▽ ◇, circled numbers ①–⑳, wave dash, etc.) | about 300 |
 | Math symbols (operators/relations/integrals/arrows/brackets for engineering math) + math typesetting (OpenType MATH) | about 220 |
 | Math italic/bold letters (used automatically by equation editors for variables/vectors) | 230 |
-| Electrical symbols (⏚ ⎓ ∿ ⏻ ⚠, etc.) | 25 |
+| Electrical symbols (⏚ ⎓ ∿ ⏻ ⚠, etc.) + circuit symbols (resistor, capacitor, diode, transistor, logic gates, etc.) | 44 |
+| Box drawing (─ ━ │ ┃ ┌ ┏ ╔ ═ ╭ ╱, etc.) | 134 |
+| Block elements (▀ ▄ █ ▌ ▐ ░ ▒ ▓, etc.) | 32 |
 
 
 ## Weights
